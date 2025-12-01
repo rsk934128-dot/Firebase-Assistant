@@ -9,7 +9,7 @@ const docSections = [
   {
     title: 'Get Started',
     description: 'Add Firebase to your app, explore the console, and learn about Firebase projects.',
-    href: '#'
+    href: '/get-started'
   },
   {
     title: 'Build',
