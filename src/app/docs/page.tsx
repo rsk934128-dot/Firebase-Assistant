@@ -19,7 +19,7 @@ const docSections = [
   {
     title: 'Release & Monitor',
     description: 'Ship your app with confidence using tools like Crashlytics, Performance Monitoring, and App Distribution.',
-    href: '#'
+    href: '/release-monitor'
   },
   {
     title: 'Engage',
