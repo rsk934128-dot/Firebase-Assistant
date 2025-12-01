@@ -6,6 +6,7 @@ import { LearningResources } from '@/components/learning-resources';
 import { UpdatesNews } from '@/components/updates-news';
 import { SupportResources } from '@/components/support-resources';
 import { Footer } from '@/components/footer';
+import { Separator } from '@/components/ui/separator';
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <div className="container mx-auto px-4 py-12 md:py-16 space-y-16 md:space-y-24">
           <CodeSnippetGenerator />
           <FeatureExplanation />
+          <Separator />
           <LearningResources />
           <div className="grid lg:grid-cols-2 gap-12">
             <UpdatesNews />
