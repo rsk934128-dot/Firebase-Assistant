@@ -43,8 +43,8 @@ export default function MainFooter() {
             <li><Link href="#" className="hover:underline hover:text-primary">Release notes</Link></li>
             <li><Link href="#" className="hover:underline hover:text-primary">Brand guidelines</Link></li>
             <li><Link href="#" className="hover:underline hover:text-primary">FAQs</Link></li>
-            <li><Link href="#" className="hover:underline hover:text-primary">Terms</Link></li>
-            <li><Link href="#" className="hover:underline hover:text-primary">Privacy</Link></li>
+            <li><Link href="#" className="hover:underline hover-text-primary">Terms</Link></li>
+            <li><Link href="/privacy" className="hover:underline hover:text-primary">Privacy</Link></li>
           </ul>
         </div>
       </div>
