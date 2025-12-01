@@ -14,7 +14,7 @@ const docSections = [
   {
     title: 'Build',
     description: 'Harness the power of Firebase to build your app with services like Authentication, Firestore, and Cloud Storage.',
-    href: '#'
+    href: '/build'
   },
   {
     title: 'Release & Monitor',
