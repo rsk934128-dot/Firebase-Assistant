@@ -1,3 +1,29 @@
+import { Header } from '@/components/header';
+import { Hero } from '@/components/hero';
+import { CodeSnippetGenerator } from '@/components/code-snippet-generator';
+import { FeatureExplanation } from '@/components/feature-explanation';
+import { LearningResources } from '@/components/learning-resources';
+import { UpdatesNews } from '@/components/updates-news';
+import { SupportResources } from '@/components/support-resources';
+import { Footer } from '@/components/footer';
+
 export default function Home() {
-  return <></>;
+  return (
+    <div className="flex flex-col min-h-screen">
+      <Header />
+      <main id="main-content" className="flex-grow">
+        <Hero />
+        <div className="container mx-auto px-4 py-12 md:py-16 space-y-16 md:space-y-24">
+          <CodeSnippetGenerator />
+          <FeatureExplanation />
+          <LearningResources />
+          <div className="grid lg:grid-cols-2 gap-12">
+            <UpdatesNews />
+            <SupportResources />
+          </div>
+        </div>
+      </main>
+      <Footer />
+    </div>
+  );
 }
