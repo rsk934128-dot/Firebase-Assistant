@@ -21,12 +21,12 @@ export default function HeroSection() {
 
         <div className="mt-8 flex flex-wrap gap-3">
             <Button asChild>
-                <Link href="#">
+                <Link href="/studio">
                     Try Firebase Studio
                 </Link>
             </Button>
             <Button variant="outline" asChild>
-                <Link href="#">
+                <Link href="/docs">
                     View docs
                 </Link>
             </Button>
