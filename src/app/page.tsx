@@ -1,11 +1,13 @@
+
 import { Header } from '@/components/header';
-import { Hero } from '@/components/hero';
-import { CodeSnippetGenerator } from '@/components/code-snippet-generator';
+import { Footer } from '@/components/footer';
 import { FeatureExplanation } from '@/components/feature-explanation';
+import Link from 'next/link';
+import { CodeSnippetGenerator } from '@/components/code-snippet-generator';
 import { LearningResources } from '@/components/learning-resources';
 import { UpdatesNews } from '@/components/updates-news';
 import { SupportResources } from '@/components/support-resources';
-import { Footer } from '@/components/footer';
+import { Hero } from '@/components/hero';
 import { Separator } from '@/components/ui/separator';
 
 export default function Home() {
