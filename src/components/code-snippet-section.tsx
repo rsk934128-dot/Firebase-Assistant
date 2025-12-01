@@ -1,26 +1,30 @@
 'use client';
 
-import { useState } from 'react';
-import { Button } from './ui/button';
-import { Textarea } from './ui/textarea';
-import { Card, CardContent } from './ui/card';
+import { useFormState, useFormStatus } from 'react-dom';
+import { generateSnippetAction } from '@/app/actions';
+import { Button } from '@/components/ui/button';
+import { Textarea } from '@/components/ui/textarea';
+import { Card, CardContent } from '@/components/ui/card';
+import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
+import { Terminal } from 'lucide-react';
+
+const initialState = {
+  codeSnippet: '',
+  error: null,
+};
+
+function SubmitButton() {
+  const { pending } = useFormStatus();
+
+  return (
+    <Button type="submit" disabled={pending}>
+      {pending ? 'Generating...' : 'Generate Snippet'}
+    </Button>
+  );
+}
 
 export default function CodeSnippetSection() {
-  const [prompt, setPrompt] = useState('');
-  const [loading, setLoading] = useState(false);
-  const [result, setResult] = useState<string | null>(null);
-
-  async function generate() {
-    setLoading(true);
-    setResult(null);
-    try {
-      // TODO: replace with real Gemini / backend call
-      await new Promise((r) => setTimeout(r, 900));
-      setResult(`// Mock snippet for: ${prompt}\nconsole.log('Hello Firebase');`);
-    } finally {
-      setLoading(false);
-    }
-  }
+  const [state, formAction] = useFormState(generateSnippetAction, initialState);
 
   return (
     <section className="px-6 md:px-12 lg:px-24 py-16">
@@ -32,36 +36,49 @@ export default function CodeSnippetSection() {
 
         <Card className="mt-6 p-4 shadow-sm">
           <CardContent className="p-2">
-            <label className="block text-sm font-medium text-foreground mb-2">Describe the snippet you want</label>
-            <Textarea
-              value={prompt}
-              onChange={(e) => setPrompt(e.target.value)}
-              placeholder="e.g., A Cloud Function to resize images uploaded to Cloud Storage"
-              className="w-full min-h-[120px] resize-vertical"
-            />
+            <form action={formAction} className="space-y-4">
+              <div className="space-y-2">
+                <label
+                  htmlFor="description"
+                  className="block text-sm font-medium text-foreground mb-2"
+                >
+                  Describe the snippet you want
+                </label>
+                <Textarea
+                  id="description"
+                  name="description"
+                  placeholder="e.g., A Cloud Function to resize images uploaded to Cloud Storage"
+                  className="w-full min-h-[120px] resize-vertical"
+                  required
+                  minLength={10}
+                />
+                {state.error?.description && (
+                  <p className="text-sm text-red-500">{state.error.description.join(', ')}</p>
+                )}
+              </div>
 
-            <div className="mt-3 flex items-center gap-3">
-              <Button
-                onClick={generate}
-                disabled={loading || prompt.trim() === ''}
-              >
-                {loading ? 'Generating...' : 'Generate Snippet'}
-              </Button>
+              <div className="flex items-center gap-3">
+                <SubmitButton />
+              </div>
+            </form>
 
-              <Button
-                variant="outline"
-                onClick={() => { setPrompt(''); setResult(null); }}
-              >
-                Clear
-              </Button>
-            </div>
+            {state.error?._errors && (
+                <Alert variant="destructive" className="mt-4">
+                    <Terminal className="h-4 w-4" />
+                    <AlertTitle>Error</AlertTitle>
+                    <AlertDescription>
+                      {state.error._errors.join(', ')}
+                    </AlertDescription>
+                </Alert>
+            )}
 
-            {result && (
-              <pre className="mt-4 overflow-auto bg-muted p-3 rounded-md text-sm text-muted-foreground">
-                <code>
-                {result}
-                </code>
-              </pre>
+            {state.codeSnippet && (
+              <div className="mt-4">
+                <h3 className="font-semibold mb-2">Generated Snippet:</h3>
+                <pre className="overflow-auto bg-muted p-3 rounded-md text-sm text-muted-foreground">
+                  <code className="language-js">{state.codeSnippet}</code>
+                </pre>
+              </div>
             )}
           </CardContent>
         </Card>
