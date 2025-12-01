@@ -27,12 +27,11 @@ export default function CodeSnippetSection() {
         body: JSON.stringify({ prompt }),
       });
 
-      if (!res.ok) {
-        const errorData = await res.json();
-        throw new Error(errorData.error || "An unknown error occurred");
-      }
-      
       const data = await res.json();
+
+      if (!res.ok) {
+        throw new Error(data.error || "An unknown error occurred");
+      }
       
       const cleanedOutput = data.output
         .replace(/```(javascript|js|typescript|ts)?\n?/gi, '')
