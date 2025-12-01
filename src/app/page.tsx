@@ -19,8 +19,10 @@ export default function Home() {
           <FeatureExplanation />
           <Separator />
           <CodeSnippetSection />
-          <ExploreProductsSection />
-          <LearningSection />
+        </div>
+        <ExploreProductsSection />
+        <div className="container mx-auto px-4 py-12 md:py-16 space-y-12 md:space-y-20">
+            <LearningSection />
         </div>
       </main>
       <MainFooter />

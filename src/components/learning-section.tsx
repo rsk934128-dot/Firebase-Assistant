@@ -11,7 +11,7 @@ export function LearningSection() {
       </p>
 
       <div className="mt-10 grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-        <div className="p-6 bg-background border rounded-xl shadow-sm">
+        <div className="p-6 bg-card border rounded-xl shadow-sm">
           <h3 className="text-xl font-semibold">Guides</h3>
           <p className="mt-2 text-muted-foreground">
             High-level overviews + step-by-step workflows.
@@ -21,7 +21,7 @@ export function LearningSection() {
           </Link>
         </div>
 
-        <div className="p-6 bg-background border rounded-xl shadow-sm">
+        <div className="p-6 bg-card border rounded-xl shadow-sm">
           <h3 className="text-xl font-semibold">Codelabs</h3>
           <p className="mt-2 text-muted-foreground">
             Hands-on tutorials to build working apps.
@@ -31,7 +31,7 @@ export function LearningSection() {
           </Link>
         </div>
 
-        <div className="p-6 bg-background border rounded-xl shadow-sm">
+        <div className="p-6 bg-card border rounded-xl shadow-sm">
           <h3 className="text-xl font-semibold">Reference Docs</h3>
           <p className="mt-2 text-muted-foreground">
             Complete documentation for SDKs & APIs.
@@ -41,7 +41,7 @@ export function LearningSection() {
           </Link>
         </div>
 
-        <div className="p-6 bg-background border rounded-xl shadow-sm">
+        <div className="p-6 bg-card border rounded-xl shadow-sm">
           <h3 className="text-xl font-semibold">Quickstarts & Samples</h3>
           <p className="mt-2 text-muted-foreground">
             Fully working example apps & templates.

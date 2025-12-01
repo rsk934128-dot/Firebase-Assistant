@@ -3,12 +3,13 @@ import Link from 'next/link';
 
 export function ExploreProductsSection() {
   return (
-    <section className="bg-muted -mx-4 -my-8 px-6 md:px-12 lg:px-24 py-16">
+    <section className="bg-muted -mx-4 px-6 md:px-12 lg:px-24 py-16">
+        <div className="container mx-auto">
       <h2 className="text-3xl font-bold">Explore Firebase Products</h2>
 
       {/* AI Section */}
-      <div className="mt-10 grid md:grid-cols-2 gap-10">
-        <div>
+      <div className="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+        <div className='lg:col-span-1'>
           <h3 className="text-2xl font-semibold mb-2">Products to help you harness AI</h3>
           <p className="text-muted-foreground">
             Use Firebase and Gemini together to make development faster, easier, and better.
@@ -42,6 +43,7 @@ export function ExploreProductsSection() {
             Launch, monitor, and iterate confidently with Firebase tools.
           </p>
         </div>
+      </div>
       </div>
     </section>
   );

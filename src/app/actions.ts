@@ -1,3 +1,4 @@
+
 'use server';
 
 import {
@@ -38,7 +39,7 @@ export async function generateSnippetAction(
     });
     // The model sometimes wraps the output in markdown code fences, let's clean it up.
     const cleanedSnippet = result.codeSnippet
-      .replace(/```(javascript|js|typescript|ts)?/gi, '')
+      .replace(/```(javascript|js|typescript|ts)?\n?/gi, '')
       .replace(/```/g, '')
       .trim();
 
