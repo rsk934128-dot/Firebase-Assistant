@@ -22,7 +22,7 @@ export default function Header() {
                 <span>Firebase Assistant</span>
               </Link>
               <div className="hidden md:flex items-center space-x-4 text-sm text-muted-foreground">
-                <Link href="#" className="hover:text-foreground">Docs</Link>
+                <Link href="/docs" className="hover:text-foreground">Docs</Link>
                 <Link href="/codelabs" className="hover:text-foreground">Codelabs</Link>
                 <Link href="/samples" className="hover:text-foreground">Samples</Link>
               </div>
@@ -59,7 +59,7 @@ export default function Header() {
         {open && (
           <div className="sm:hidden border-t">
             <div className="container flex flex-col space-y-2 px-4 py-4 text-muted-foreground">
-              <Link href="#" className="py-2 hover:text-foreground">Docs</Link>
+              <Link href="/docs" className="py-2 hover:text-foreground">Docs</Link>
               <Link href="/codelabs" className="py-2 hover:text-foreground">Codelabs</Link>
               <Link href="/samples" className="py-2 hover:text-foreground">Samples</Link>
             </div>
