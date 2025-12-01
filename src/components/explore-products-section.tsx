@@ -1,49 +1,52 @@
+'use client';
 
 import Link from 'next/link';
+import { Card, CardHeader, CardTitle, CardContent } from './ui/card';
 
-export function ExploreProductsSection() {
+function ProductCard({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <section className="bg-muted -mx-4 px-6 md:px-12 lg:px-24 py-16">
-        <div className="container mx-auto">
-      <h2 className="text-3xl font-bold">Explore Firebase Products</h2>
+    <Card>
+      <CardHeader>
+        <CardTitle className="text-lg">{title}</CardTitle>
+      </CardHeader>
+      <CardContent>
+        <p className="text-sm text-muted-foreground">{children}</p>
+      </CardContent>
+    </Card>
+  );
+}
 
-      {/* AI Section */}
-      <div className="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-10">
-        <div className='lg:col-span-1'>
-          <h3 className="text-2xl font-semibold mb-2">Products to help you harness AI</h3>
-          <p className="text-muted-foreground">
-            Use Firebase and Gemini together to make development faster, easier, and better.
-          </p>
+export default function ExploreProductsSection() {
+  return (
+    <section className="px-6 md:px-12 lg:px-24 py-16 bg-muted/40">
+      <div className="max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold">Explore Firebase Products</h2>
 
-          <ul className="mt-4 space-y-2">
-            <li>• Access agentive tools through MCP server or Gemini CLI</li>
-            <li>• Get AI-powered assistance in Firebase Console</li>
-            <li>• Build AI-powered experiences using APIs and SDKs</li>
-            <li>• Access Gemini models from your apps</li>
-          </ul>
+        <div className="mt-8 grid lg:grid-cols-3 gap-6">
+          <div className='lg:col-span-1'>
+            <h3 className="text-2xl font-semibold mb-2">Products to help you harness AI</h3>
+            <p className="text-muted-foreground">
+              Use Firebase and Gemini together to make development faster, easier, and better.
+            </p>
 
-          <Link
-            href="#"
-            className="inline-block mt-4 text-primary font-medium hover:underline"
-          >
-            Learn more →
-          </Link>
-        </div>
+            <ul className="mt-4 space-y-2 text-foreground">
+              <li>• Access agentive tools through MCP server or Gemini CLI</li>
+              <li>• Get AI-powered assistance in Firebase Console</li>
+              <li>• Build AI-powered experiences using APIs and SDKs</li>
+              <li>• Access Gemini models from your apps</li>
+            </ul>
 
-        <div className="p-6 bg-background border rounded-xl shadow-sm">
-          <h3 className="text-xl font-semibold">Products to help you BUILD your app</h3>
-          <p className="mt-2 text-muted-foreground">
+            <Link href="#" className="mt-4 inline-block text-primary font-medium hover:underline">Learn more →</Link>
+          </div>
+
+          <ProductCard title="Build">
             Build and deploy your Firebase-powered application with speed and confidence.
-          </p>
-        </div>
+          </ProductCard>
 
-        <div className="p-6 bg-background border rounded-xl shadow-sm">
-          <h3 className="text-xl font-semibold">Products to help you RUN your app</h3>
-          <p className="mt-2 text-muted-foreground">
+          <ProductCard title="Run">
             Launch, monitor, and iterate confidently with Firebase tools.
-          </p>
+          </ProductCard>
         </div>
-      </div>
       </div>
     </section>
   );

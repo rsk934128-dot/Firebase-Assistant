@@ -1,25 +1,36 @@
-
 'use client';
 
-import { Rocket } from 'lucide-react';
+import Link from 'next/link';
+import { Button } from './ui/button';
 
-export function HeroSection() {
+export default function HeroSection() {
   return (
-    <section className="w-full bg-card py-20 md:py-24">
-       <div className="container mx-auto text-center px-4">
-        <h1 className="text-4xl md:text-6xl font-bold leading-tight text-primary">
+    <section className="px-6 md:px-12 lg:px-24 py-20 bg-gradient-to-b from-primary/5 to-background">
+      <div className="container mx-auto">
+        <h1 className="text-4xl md:text-6xl font-extrabold leading-tight tracking-tight text-foreground">
           Firebase Developer Documentation
         </h1>
-        <p className="mt-4 text-lg md:text-xl max-w-2xl mx-auto text-muted-foreground">
-          If you're already familiar with Firebase products, get started with the fundamentals—
-          like adding Firebase to your app!
+
+        <p className="mt-4 text-lg md:text-xl max-w-3xl text-muted-foreground">
+          If you're already familiar with the suite of Firebase products, get started with the fundamentals — like adding Firebase to your app!
         </p>
 
-        <p className="mt-6 text-base text-muted-foreground flex items-center justify-center gap-2">
-          <Rocket className="h-5 w-5 text-primary" />
-          Try out <span className="font-semibold text-foreground">Firebase Studio</span> to rapidly prototype,
-          build, and ship full-stack AI-infused apps.
+        <p className="mt-6 text-base text-foreground font-medium">
+          🚀 Try out <span className="font-semibold text-primary">Firebase Studio</span> to rapidly prototype, build, and ship full-stack AI-infused apps.
         </p>
+
+        <div className="mt-8 flex flex-wrap gap-3">
+            <Button asChild>
+                <Link href="#">
+                    Try Firebase Studio
+                </Link>
+            </Button>
+            <Button variant="outline" asChild>
+                <Link href="#">
+                    View docs
+                </Link>
+            </Button>
+        </div>
       </div>
     </section>
   );
