@@ -29,7 +29,7 @@ const docSections = [
   {
     title: 'AI',
     description: 'Integrate the power of Gemini into your applications with Firebase Genkit and other AI extensions.',
-    href: '#'
+    href: '/ai'
   },
     {
     title: 'SDK Reference',
