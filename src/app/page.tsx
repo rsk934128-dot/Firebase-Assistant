@@ -16,9 +16,9 @@ export default function Home() {
       <main id="main-content" className="flex-grow">
         <HeroSection />
         <div className="container mx-auto px-4 py-12 md:py-16 space-y-12 md:space-y-20">
-          <CodeSnippetSection />
           <FeatureExplanation />
           <Separator />
+          <CodeSnippetSection />
           <ExploreProductsSection />
           <LearningSection />
         </div>
