@@ -34,7 +34,7 @@ export default function CodeSnippetSection() {
         throw new Error(data.error || "An unknown error occurred");
       }
       
-      const cleanedOutput = data.output
+      const cleanedOutput = (data.text || "")
         .replace(/```(javascript|js|typescript|ts)?\n?/gi, '')
         .replace(/```/g, '')
         .trim();

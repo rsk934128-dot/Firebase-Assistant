@@ -30,9 +30,9 @@ export async function POST(req: Request) {
     
     const result = await model.generateContent(fullPrompt);
 
-    const output = result.response.text();
+    const text = result.response.text();
 
-    return NextResponse.json({ output });
+    return NextResponse.json({ success: true, text });
   } catch (error: any) {
     console.error("Gemini API Error:", error);
     return NextResponse.json(
