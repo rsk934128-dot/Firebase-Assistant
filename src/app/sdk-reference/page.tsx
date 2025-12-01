@@ -89,7 +89,7 @@ await uploadBytes(ref(storage, \`files/\${file.name}\`), file);`}</CodeBlock>
             </div>
              <div>
                 <h3 className="font-semibold text-lg">Initialization</h3>
-                 <p className='mt-2 text-muted-foreground'>In your `AppDelegate.swift`:</p>
+                 <p className='mt-2 text-muted-foreground'>In your \`AppDelegate.swift\`:</p>
                 <CodeBlock>{`import Firebase
 
 func application(
@@ -123,13 +123,13 @@ db.collection("users").document("123").getDocument { document, error in
             <div>
                 <h3 className="font-semibold text-lg">Installation</h3>
                 <p className='mt-2 text-muted-foreground'>Add Firebase using <strong>Gradle</strong>:</p>
-                <h4 className='font-medium mt-4'>Project-level `build.gradle`</h4>
+                <h4 className='font-medium mt-4'>Project-level \`build.gradle\`</h4>
                 <CodeBlock>{`buildscript {
   dependencies {
     classpath 'com.google.gms:google-services:4.4.0'
   }
 }`}</CodeBlock>
-                <h4 className='font-medium mt-4'>App-level `build.gradle`</h4>
+                <h4 className='font-medium mt-4'>App-level \`build.gradle\`</h4>
                 <CodeBlock>{`plugins {
   id 'com.google.gms.google-services'
 }
