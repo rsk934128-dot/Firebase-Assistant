@@ -34,7 +34,7 @@ const docSections = [
     {
     title: 'SDK Reference',
     description: 'Dive deep into the Firebase SDKs for Web, iOS, Android, and more.',
-    href: '#'
+    href: '/sdk-reference'
   }
 ];
 
