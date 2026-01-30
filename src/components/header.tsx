@@ -31,6 +31,7 @@ export default function Header() {
                 <Link href="/chat" className="hover:text-foreground">Chat</Link>
                 <Link href="/codelabs" className="hover:text-foreground">Codelabs</Link>
                 <Link href="/samples" className="hover:text-foreground">Samples</Link>
+                <Link href="/news" className="hover:text-foreground">News</Link>
               </div>
             </div>
 
@@ -86,6 +87,7 @@ export default function Header() {
               <Link href="/chat" className="py-2 hover:text-foreground" onClick={()=>setOpen(false)}>Chat</Link>
               <Link href="/codelabs" className="py-2 hover:text-foreground" onClick={()=>setOpen(false)}>Codelabs</Link>
               <Link href="/samples" className="py-2 hover:text-foreground" onClick={()=>setOpen(false)}>Samples</Link>
+              <Link href="/news" className="py-2 hover:text-foreground" onClick={()=>setOpen(false)}>News</Link>
               <div className="border-t pt-4 mt-2">
                 {loading ? (
                     <Skeleton className="h-9 w-full" />
