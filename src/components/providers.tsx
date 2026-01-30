@@ -1,6 +1,7 @@
 'use client';
 
 import { createContext, useEffect, useState, ReactNode, useContext } from 'react';
+import { FirebaseClientProvider } from '@/firebase/client-provider';
 
 type Theme = 'light' | 'dark';
 const ThemeContext = createContext({
@@ -50,7 +51,7 @@ export default function Providers({ children }: { children: ReactNode }) {
 
   return (
     <ThemeContext.Provider value={{ theme, toggle }}>
-      {children}
+      <FirebaseClientProvider>{children}</FirebaseClientProvider>
     </ThemeContext.Provider>
   );
 }
