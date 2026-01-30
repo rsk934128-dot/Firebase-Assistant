@@ -1,3 +1,4 @@
+
 import Header from '@/components/header';
 import MainFooter from '@/components/main-footer';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -26,7 +27,7 @@ export default function BuildPage() {
           <section>
             <h2 className="text-3xl font-semibold border-b pb-2">1. Firebase Authentication</h2>
             <p className="mt-4 text-muted-foreground">
-             Firebase Authentication offers secure and easy-to-integrate user management for web and mobile apps. এটি ব্যবহার করলে আপনি শক্তিশালী অথেনটিকেশন সিস্টেম তৈরি করতে পারবেন, কম কোডে এবং কম ঝামেলায়।
+              Firebase Authentication provides an easy and secure way to manage users for your web and mobile apps. It lets you build a robust authentication system with less code and hassle.
             </p>
             <div className="mt-4 space-y-2">
                 <h3 className="font-semibold text-lg">Key Features</h3>
@@ -52,7 +53,7 @@ signInWithEmailAndPassword(auth, "user@example.com", "password123");`}</CodeBloc
 
           <section>
             <h2 className="text-3xl font-semibold border-b pb-2">2. Cloud Firestore</h2>
-            <p className="mt-4 text-muted-foreground">Firestore হলো Google-এর রিয়েলটাইম, সার্ভারলেস NoSQL ডাটাবেস, যেখানে structured document ভিত্তিক ডাটা সংরক্ষণ করা হয়।</p>
+            <p className="mt-4 text-muted-foreground">Firestore is Google's real-time, serverless NoSQL database for storing structured, document-based data.</p>
             <div className="mt-4 space-y-2">
                 <h3 className="font-semibold text-lg">Why Firestore?</h3>
                 <ul className="list-disc pl-5 text-muted-foreground">
@@ -81,7 +82,7 @@ console.log(snap.data());`}</CodeBlock>
 
           <section>
             <h2 className="text-3xl font-semibold border-b pb-2">3. Cloud Storage</h2>
-            <p className="mt-4 text-muted-foreground">Cloud Storage for Firebase allows you to securely upload and serve user-generated content like images, videos, documents, and more।</p>
+            <p className="mt-4 text-muted-foreground">Cloud Storage for Firebase allows you to securely upload and serve user-generated content like images, videos, documents, and more.</p>
             <div className="mt-4 space-y-2">
                 <h3 className="font-semibold text-lg">Why Cloud Storage?</h3>
                 <ul className="list-disc pl-5 text-muted-foreground">
@@ -105,7 +106,7 @@ await uploadBytes(fileRef, fileBlob);`}</CodeBlock>
 
           <section>
             <h2 className="text-3xl font-semibold border-b pb-2">4. Serverless Logic with Cloud Functions</h2>
-             <p className="mt-4 text-muted-foreground">Cloud Functions আপনাকে serverless backend দেয়। আপনি TypeScript/Node.js দিয়ে logic লিখে deploy করতে পারবেন।</p>
+             <p className="mt-4 text-muted-foreground">Cloud Functions provides a serverless backend. You can write and deploy logic using TypeScript/Node.js.</p>
             <div className="mt-4 space-y-2">
                 <h3 className="font-semibold text-lg">Use Cases</h3>
                 <ul className="list-disc pl-5 text-muted-foreground">
@@ -129,13 +130,13 @@ await uploadBytes(fileRef, fileBlob);`}</CodeBlock>
                     <li>Field-level access policies</li>
                     <li>Realtime and Firestore rules</li>
                 </ul>
-                 <p className="mt-2">🔥 আপনি চাইলে আমি <strong>Production-ready Security Rules template</strong> সরাসরি আপনার প্রজেক্ট অনুযায়ী লিখে দিতে পারি।</p>
+                 <p className="mt-2">🔥 I can write a production-ready Security Rules template tailored to your project.</p>
             </div>
           </section>
 
           <section>
             <h2 className="text-3xl font-semibold border-b pb-2">6. Local Development with Emulator Suite</h2>
-            <p className="mt-4 text-muted-foreground">Firebase Emulator Suite দিয়ে আপনি Firestore, Auth, Functions, Hosting সহ সব কিছু লোকালি রান করতে পারবেন।</p>
+            <p className="mt-4 text-muted-foreground">With the Firebase Emulator Suite, you can run services like Firestore, Auth, Functions, and Hosting locally.</p>
             <div className="mt-4 space-y-2">
                 <h3 className="font-semibold text-lg">Features</h3>
                 <ul className="list-disc pl-5 text-muted-foreground">

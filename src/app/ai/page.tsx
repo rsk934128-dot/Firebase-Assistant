@@ -25,7 +25,7 @@ export default function AIPage() {
           <section>
             <h2 className="text-3xl font-semibold border-b pb-2">1. Firebase Genkit (The Future of App-Integrated AI)</h2>
             <p className="mt-4 text-muted-foreground">
-              Genkit একটি ওপেন-সোর্স ফ্রেমওয়ার্ক, যা আপনার অ্যাপে Gemini এবং অন্যান্য মডেল ব্যবহারে সহজ, সুরক্ষিত এবং developer-friendly solution দেয়।
+              Genkit is an open-source framework that provides a simple, secure, and developer-friendly solution for using Gemini and other models in your app.
             </p>
             <div className="mt-4 space-y-2">
                 <h3 className="font-semibold text-lg">Key Features</h3>
@@ -51,7 +51,7 @@ console.log(result.output);`}</CodeBlock>
 
           <section>
             <h2 className="text-3xl font-semibold border-b pb-2">2. Gemini API (Direct Model Access)</h2>
-            <p className="mt-4 text-muted-foreground">Gemini API আপনাকে Google-এর সর্বশেষ multimodal মডেলগুলো ব্যবহার করতে দেয় — text, image, video, audio সবই একসাথে প্রোসেস করতে সক্ষম।</p>
+            <p className="mt-4 text-muted-foreground">The Gemini API allows you to use Google's latest multimodal models—capable of processing text, image, video, and audio all at once.</p>
             <div className="mt-4 space-y-2">
                 <h3 className="font-semibold text-lg">What You Can Build</h3>
                 <ul className="list-disc pl-5 text-muted-foreground">
@@ -100,7 +100,7 @@ console.log(response.text());`}</CodeBlock>
 
           <section>
             <h2 className="text-3xl font-semibold border-b pb-2">4. On-Device AI (Gemini Nano via Android AICore)</h2>
-             <p className="mt-4 text-muted-foreground">Gemini Nano আপনাকে offline, secure, এবং low-latency AI inference করতে দেয় Android ডিভাইসেই।</p>
+             <p className="mt-4 text-muted-foreground">Gemini Nano allows you to perform offline, secure, and low-latency AI inference directly on Android devices.</p>
             <div className="mt-4 space-y-2">
                 <h3 className="font-semibold text-lg">Use Cases</h3>
                 <ul className="list-disc pl-5 text-muted-foreground">

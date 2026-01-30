@@ -25,7 +25,7 @@ export default function ReleaseMonitorPage() {
           <section>
             <h2 className="text-3xl font-semibold border-b pb-2">1. Firebase Crashlytics</h2>
             <p className="mt-4 text-muted-foreground">
-              Crashlytics হলো real-time crash reporting টুল যা আপনাকে দ্রুত জানতে সাহায্য করে কোথায় এবং কেন আপনার অ্যাপ ক্র্যাশ করছে।
+              Crashlytics is a real-time crash reporting tool that helps you quickly identify where and why your app is crashing.
             </p>
             <div className="mt-4 space-y-2">
                 <h3 className="font-semibold text-lg">Key Features</h3>
@@ -34,7 +34,7 @@ export default function ReleaseMonitorPage() {
                     <li>Issue grouping by root cause</li>
                     <li>Crash-free users dashboard</li>
                     <li>Logs, stack traces, and breadcrumbs</li>
-                    <li>Velocity alerts (বড় সমস্যা দ্রুত শনাক্ত করে)</li>
+                    <li>Velocity alerts (quickly identifies widespread issues)</li>
                 </ul>
             </div>
              <div className="mt-4">
@@ -52,7 +52,7 @@ logEvent(analytics, "exception", {
 
           <section>
             <h2 className="text-3xl font-semibold border-b pb-2">2. Performance Monitoring</h2>
-            <p className="mt-4 text-muted-foreground">Firebase Performance Monitoring আপনাকে বুঝতে সাহায্য করে আপনার অ্যাপ বাস্তবে কেমন কাজ করছে—লোড টাইম, নেটওয়ার্ক রিকোয়েস্ট, UI responsiveness ইত্যাদি।</p>
+            <p className="mt-4 text-muted-foreground">Firebase Performance Monitoring helps you understand how your app is performing in the wild—tracking metrics like load times, network requests, and UI responsiveness.</p>
             <div className="mt-4 space-y-2">
                 <h3 className="font-semibold text-lg">Key Metrics</h3>
                 <ul className="list-disc pl-5 text-muted-foreground">
@@ -78,7 +78,7 @@ t.stop();`}</CodeBlock>
 
           <section>
             <h2 className="text-3xl font-semibold border-b pb-2">3. Firebase App Distribution</h2>
-            <p className="mt-4 text-muted-foreground">App Distribution আপনাকে দ্রুত আপনার অ্যাপ build testers, internal teammates, QA engineers বা stakeholders-দের কাছে পৌঁছে দিতে সাহায্য করে।</p>
+            <p className="mt-4 text-muted-foreground">App Distribution helps you quickly deliver your app builds to testers, internal teammates, QA engineers, and other stakeholders.</p>
             <div className="mt-4 space-y-2">
                 <h3 className="font-semibold text-lg">Why Use App Distribution?</h3>
                 <ul className="list-disc pl-5 text-muted-foreground">
@@ -93,7 +93,7 @@ t.stop();`}</CodeBlock>
 
           <section>
             <h2 className="text-3xl font-semibold border-b pb-2">4. Monitoring App Health (Analytics + Crashlytics)</h2>
-             <p className="mt-4 text-muted-foreground">Firebase Analytics + Crashlytics একত্রে আপনাকে একটি গভীর insight দেয়:</p>
+             <p className="mt-4 text-muted-foreground">Firebase Analytics and Crashlytics work together to give you deep insights into:</p>
             <div className="mt-4 space-y-2">
                 <h3 className="font-semibold text-lg">What You Can Track</h3>
                 <ul className="list-disc pl-5 text-muted-foreground">
@@ -107,7 +107,7 @@ t.stop();`}</CodeBlock>
           
           <section>
             <h2 className="text-3xl font-semibold border-b pb-2">5. A/B Testing & Remote Config</h2>
-            <p className="mt-4 text-muted-foreground">শুধু মনিটরিং নয়—Firebase আপনাকে অ্যাপ behavior ডাইনামিকভাবে টিউন করতে দেয়, কোনো redeploy ছাড়াই।</p>
+            <p className="mt-4 text-muted-foreground">It's not just about monitoring—Firebase lets you dynamically tune app behavior without a full redeployment.</p>
             <div className="mt-4 space-y-4">
                 <div>
                     <h3 className="font-semibold text-lg">Remote Config</h3>
@@ -130,7 +130,7 @@ t.stop();`}</CodeBlock>
 
           <section>
             <h2 className="text-3xl font-semibold border-b pb-2">6. DebugView (Analytics)</h2>
-            <p className="mt-4 text-muted-foreground">রিয়েলটাইমে debug events দেখতে চাইলে DebugView অসাধারণ:</p>
+            <p className="mt-4 text-muted-foreground">DebugView is excellent for viewing debug events in real-time:</p>
             <ul className="list-disc pl-5 text-muted-foreground mt-2">
                 <li>Live events</li>
                 <li>Parameter tracking</li>
@@ -142,7 +142,7 @@ t.stop();`}</CodeBlock>
            <section>
             <h2 className="text-3xl font-semibold border-b pb-2">7. Build → Release → Monitor (Workflow Overview)</h2>
             <CodeBlock>{`[ Develop ] → [ Test & Distribute ] → [ Release ] → [ Monitor ] → [ Improve ] → (Repeat)`}</CodeBlock>
-            <p className="mt-4 text-muted-foreground">Firebase আপনাকে সম্পূর্ণ lifecycle-এর জন্য টুল দেয় যাতে আপনি **ফাস্টার ডেলিভারি + স্টেবল অ্যাপ + হ্যাপি ইউজারস** নিশ্চিত করতে পারেন।</p>
+            <p className="mt-4 text-muted-foreground">Firebase gives you tools for the entire lifecycle, ensuring you can achieve **faster delivery, a more stable app, and happier users**.</p>
           </section>
 
         </div>
