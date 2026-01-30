@@ -2,6 +2,8 @@
 
 Welcome to the Firebase Assistant, a Next.js application designed to be an AI-powered companion for Firebase developers. This app combines comprehensive documentation, interactive AI tools, and real-time updates to accelerate your development workflow.
 
+![Firebase Assistant Hero Image](https://picsum.photos/seed/app-hero/1200/600)
+
 This project is built with Firebase Studio, demonstrating how to rapidly prototype and build full-stack, AI-infused applications.
 
 ---
@@ -18,6 +20,13 @@ This application is packed with features to help you learn, build, and stay upda
 *   **📰 Real-time News & Updates:** Stay current with the latest news, releases, and articles from the official Firebase ecosystem, presented in a clean, feed-like interface.
 *   **🎓 Learning Resources:** Explore dedicated sections for **Codelabs** and **Code Samples** to get hands-on experience and explore fully working app templates.
 *   **⚖️ Legal Pages:** Includes production-ready **Privacy Policy** and **Terms of Service** pages, essential for any modern web application.
+
+---
+## 📸 Screenshots
+
+| AI Chat Assistant | Code Generation | Documentation |
+| :---: | :---: | :---: |
+| ![AI Chat](https://picsum.photos/seed/chat-feature/400/300) | ![Code Generation](https://picsum.photos/seed/codegen-feature/400/300) | ![Documentation](https://picsum.photos/seed/docs-feature/400/300) |
 
 ---
 
