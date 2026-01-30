@@ -6,7 +6,8 @@ import { useState } from 'react';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
 import { FirebaseLogo } from './icons';
-import { Menu, Moon, Sun } from 'lucide-react';
+import { Menu, Moon, Sun, Search } from 'lucide-react';
+import { searchAction } from '@/app/actions';
 
 export default function Header() {
   const { theme, toggle } = useTheme();
@@ -30,12 +31,14 @@ export default function Header() {
             </div>
 
             <div className="flex items-center gap-2">
-              <div className="hidden sm:block">
+              <form action={searchAction} className="hidden sm:block relative group">
+                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground transition-colors group-focus-within:text-foreground" />
                 <Input
+                  name="query"
                   placeholder="Search docs..."
-                  className="h-9"
+                  className="h-9 pl-9"
                 />
-              </div>
+              </form>
 
               <Button
                 variant="ghost"

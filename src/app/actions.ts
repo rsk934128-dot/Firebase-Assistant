@@ -3,6 +3,8 @@
 import {
   generateFirebaseCodeSnippet,
 } from '@/ai/flows/generate-firebase-code-snippet';
+import { smartSearch } from '@/ai/flows/smart-search-flow';
+import { redirect } from 'next/navigation';
 import { z } from 'zod';
 
 const snippetSchema = z.object({
@@ -49,5 +51,30 @@ export async function generateSnippetAction(
       codeSnippet: '',
       error: { _errors: ['Failed to generate code snippet. Please try again later.'] },
     };
+  }
+}
+
+
+const searchSchema = z.object({
+  query: z.string().min(1, 'Search query cannot be empty.'),
+});
+
+export async function searchAction(formData: FormData) {
+  const validatedFields = searchSchema.safeParse({
+    query: formData.get('query'),
+  });
+
+  if (!validatedFields.success) {
+    // Redirect to docs if query is empty or invalid
+    redirect('/docs');
+  }
+
+  try {
+    const result = await smartSearch({ query: validatedFields.data.query });
+    redirect(result.path || '/docs');
+  } catch (e) {
+    console.error('Search action failed:', e);
+    // Fallback on error
+    redirect('/docs');
   }
 }
